@@ -1,10 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=d4a373&height=120&section=header&text=olemdiga&fontSize=40&fontColor=e8edf2&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=d4a373&height=100&section=header" />
 </p>
+
+<h1 align="center" style="font-size: 4rem; font-weight: 700; letter-spacing: 2px;">
+  OLEM DIGA
+</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=22&duration=3000&pause=1000&color=d4a373&center=true&vCenter=true&width=435&lines=Finding+my+path.;Walking+it+well.;Leaving+something+that+matters." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=2800&pause=1200&color=d4a373&center=true&vCenter=true&width=435&lines=Finding+my+path.;Walking+it+well.;Leaving+something+that+matters." alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,9 +16,7 @@
 
 **I build systems. Mostly for myself. Sometimes they help others.**
 
-I am not a general-purpose developer. My mind runs on a specific stack: INTP cognition, Enneagram 5w4 drive, and Level 1 ASD sensory processing. I work in waves, not sprints. I value depth over breadth, and I distrust any tool I haven't taken apart.
-
-This profile is not a resume. It's a record of the systems I'm building to navigate a world not designed for my wiring.
+INTP cognition. Enneagram 5w4. Level 1 ASD sensory processing. I work in waves, not sprints. Depth over breadth. This profile is not a resume. It's the record of a vessel navigating a world not built for its wiring.
 
 <br />
 
@@ -25,20 +27,26 @@ This profile is not a resume. It's a record of the systems I'm building to navig
 
 <br />
 
-### The Operating Principles
+### Operating Principles
 
-- **Foundation before construction.** You cannot build a cathedral on borrowed ground.
-- **Shadow before legacy.** Know what you're capable of, including the parts you'd rather avoid.
-- **Protocols over willpower.** If it relies on me remembering in the moment, it will fail.
-- **The cathedral question:** Am I building something that would matter if my name were removed from it?
+- **Foundation before construction.**
+- **Shadow before legacy.**
+- **Protocols over willpower.**
+- **The cathedral question:** *Would this matter if my name were removed?*
 
----
+<br />
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=olemdiga&theme=dark&hide_border=true&background=0a0e14&stroke=d4a373&ring=d4a373&fire=d4a373&currStreakLabel=d4a373&sideNums=9aa9b9&currStreakNum=e8edf2&sideLabels=9aa9b9&dates=5c6a7a" alt="GitHub Streak" />
+</p>
+
+<br />
 
 ### Notes
 
-This README is static. I update it when the system changes significantly, not when I feel like performing productivity.
+This README is static. I update it when the system changes significantly.
 
-If you find something useful here, you are welcome to take it. But this was not built for you. It was built to keep one specific person walking.
+If you find something useful, take it. But this was built for one person.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=d4a373&height=80&section=footer" />
