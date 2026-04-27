@@ -16,7 +16,7 @@
 
 **I build systems. Mostly for myself. Sometimes they help others.**
 
-INTP cognition. Enneagram 5w4. Level 1 ASD sensory processing. I work in waves, not sprints. Depth over breadth. This profile is not a resume. It's the record of a vessel navigating a world not built for its wiring.
+This profile is the public record of a private architecture. INTP cognition. Enneagram 5w4. Level 1 ASD sensory and executive profile. I work in waves, not sprints. Depth over breadth. The central project is **[The Way of Olem Diga](https://modigaphemelo.github.io/the-way-of-olem-diga/)**, a personal operating manual built for a mind that came with no blueprint.
 
 <br />
 
@@ -29,16 +29,10 @@ INTP cognition. Enneagram 5w4. Level 1 ASD sensory processing. I work in waves, 
 
 ### Operating Principles
 
-- **Foundation before construction.**
-- **Shadow before legacy.**
-- **Protocols over willpower.**
+- **Foundation before construction.** You cannot build a cathedral on borrowed ground.
+- **Shadow before legacy.** Know what you are capable of, including the difficult parts.
+- **Protocols over willpower.** If it relies on remembering in the moment, it will fail.
 - **The cathedral question:** *Would this matter if my name were removed?*
-
-<br />
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=olemdiga&theme=dark&hide_border=true&background=0a0e14&stroke=d4a373&ring=d4a373&fire=d4a373&currStreakLabel=d4a373&sideNums=9aa9b9&currStreakNum=e8edf2&sideLabels=9aa9b9&dates=5c6a7a" alt="GitHub Streak" />
-</p>
 
 <br />
 
