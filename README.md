@@ -16,7 +16,7 @@
 
 **I build systems. Mostly for myself. Sometimes they help others.**
 
-This profile is the public record of a private architecture. INTP cognition. Enneagram 5w4. Level 1 ASD sensory and executive profile. I work in waves, not sprints. Depth over breadth. The central project is **[The Way of Olem Diga](https://modigaphemelo.github.io/the-way-of-olem-diga/)**, a personal operating manual built for a mind that came with no blueprint.
+This profile is the public record of a private architecture. INTP cognition. Enneagram 5w4. Level 1 ASD sensory and executive profile. I work in waves, not sprints. Depth over breadth. The central project is **[The Way of Olem Diga](https://olemdiga.github.io/the-way-of-olem-diga/)**, a personal operating manual built for a mind that came with no blueprint.
 
 <br />
 
